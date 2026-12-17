@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Aexon in numbers: 8 live integrations, 5 product modules, 24/7 automated replies, first flow in under 15 minutes">
+<defs>
+  <linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0C0E20"/><stop offset="0.6" stop-color="#161833"/><stop offset="1" stop-color="#1F2241"/>
+  </linearGradient>
+  <linearGradient id="limes" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#9FE03A"/><stop offset="1" stop-color="#50AB3D"/>
+  </linearGradient>
+  <linearGradient id="ribs" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1B7A34" stop-opacity="0"/><stop offset="0.5" stop-color="#50AB3D" stop-opacity="0.22"/><stop offset="1" stop-color="#9FE03A" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glows" cx="1100" cy="0" r="420" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#50AB3D" stop-opacity="0.22"/><stop offset="1" stop-color="#50AB3D" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grids" width="36" height="36" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+  </pattern>
+  <filter id="grains" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/>
+  </filter>
+  <clipPath id="clips"><rect width="1200" height="150" rx="20"/></clipPath></defs>
+<style>text{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style>
+<g clip-path="url(#clips)">
+  <rect width="1200" height="150" fill="url(#bgs)"/>
+  <rect width="1200" height="150" fill="url(#grids)"/>
+  <rect width="1200" height="150" fill="url(#glows)"/>
+  
+  <rect width="1200" height="150" filter="url(#grains)"/>
+  <rect x="0" y="147" width="1200" height="3" fill="url(#limes)" opacity="0.9"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="149" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+<text x="150" y="82" font-size="42" font-weight="800" text-anchor="middle" fill="url(#limes)">8</text>
+<text x="150" y="112" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle" fill="#B4B8D6">LIVE INTEGRATIONS</text>
+<rect x="300" y="34" width="1" height="82" fill="#FFFFFF" fill-opacity="0.12"/>
+<text x="450" y="82" font-size="42" font-weight="800" text-anchor="middle" fill="url(#limes)">5</text>
+<text x="450" y="112" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle" fill="#B4B8D6">PRODUCT MODULES</text>
+<rect x="600" y="34" width="1" height="82" fill="#FFFFFF" fill-opacity="0.12"/>
+<text x="750" y="82" font-size="42" font-weight="800" text-anchor="middle" fill="url(#limes)">24/7</text>
+<text x="750" y="112" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle" fill="#B4B8D6">AUTOMATED REPLIES</text>
+<rect x="900" y="34" width="1" height="82" fill="#FFFFFF" fill-opacity="0.12"/>
+<text x="1050" y="82" font-size="42" font-weight="800" text-anchor="middle" fill="url(#limes)">&lt;15 min</text>
+<text x="1050" y="112" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle" fill="#B4B8D6">TO YOUR FIRST FLOW</text>
+</svg>

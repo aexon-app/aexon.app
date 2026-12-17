@@ -1,0 +1,9 @@
+# Brand master files (vector SVG, full-size PNG). Keep them out of the public repo.
+.brand-private/
+*Transparent logo*
+*.ai
+*.psd
+*.fig
+
+# OS
+.DS_Store

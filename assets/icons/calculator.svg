@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="calculator">
+<defs>
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A2D58"/><stop offset="1" stop-color="#161833"/></linearGradient>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9F28A"/><stop offset="1" stop-color="#50AB3D"/></linearGradient>
+  <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FE03A" stop-opacity="0.8"/><stop offset="1" stop-color="#2A2D58" stop-opacity="0.6"/></linearGradient>
+  <filter id="n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/></filter>
+  <clipPath id="c"><rect width="56" height="56" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="56" height="56" fill="url(#t)"/><rect width="56" height="56" filter="url(#n)"/></g>
+<rect x="0.75" y="0.75" width="54.5" height="54.5" rx="14.5" fill="none" stroke="url(#e)" stroke-width="1.5"/>
+<g fill="none" stroke="url(#g)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="12" width="24" height="32" rx="3"/><rect x="20" y="16" width="16" height="7" rx="1"/><path d="M21 29h2M27 29h2M33 29h2M21 35h2M27 35h2M33 35h2M21 40h2M27 40h2M33 40h2"/></g>
+</svg>
