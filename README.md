@@ -347,8 +347,13 @@ See the side-by-side pages: <a href="https://aexon.app/wati-alternative">Wati al
   </tr>
 </table>
 
-> "Aexon helps our team manage WhatsApp leads, follow-ups, and customer conversations without switching between multiple tools."
-> <br/><sub>Real estate business owner · <a href="https://www.instagram.com/reel/DfBzFtRv-8T/">Watch a customer story on Instagram</a></sub>
+## What Clients Say
+
+<div align="center">
+  <img src="./assets/testimonial.svg" width="100%" alt="Guniyal Goods, food products and edible oils: Meta account approval came within 2 hours. For the last 2 to 3 months, bulk messaging and tracking for all our leads has been working well." />
+  <br/>
+  <sub>Guniyal Goods uses Aexon for WhatsApp Business API approval, bulk WhatsApp messaging and lead tracking. <a href="https://www.instagram.com/reel/DfBzFtRv-8T/">Watch another customer story on Instagram</a></sub>
+</div>
 
 <div align="center">
   <a href="https://wa.me/918160108049">
